@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Figtree", sans-serif;
+}
+
+:root {
+  --yellow: #F4D04E;
+  --black: #111111;
+  --grey: #6B6B6B;
+  --white: #FFFFFF;
+}
+
+
+body {
+  background-color: var(--yellow);
+  height: 100vh;
+}
+
+main {
+  box-shadow: 6px 6px 0 black;
+
+  .badge {
+    background-color: var(--yellow);
+  }
+
+  .fr-1 {
+    font-size: .9rem;
+    color: var(--black);
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    color: var(--black);
+  }
+
+  .fr-2 {
+    font-size: .9rem;
+    color: var(--grey);
+  }
+}
